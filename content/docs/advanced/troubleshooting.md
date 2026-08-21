@@ -10,7 +10,7 @@ Common issues and their solutions.
 
 ### Script Not Found (404)
 
-**Symptoms**: goto shows "404 Not Found" or blank screen
+**Symptoms**: Fynerisor shows "404 Not Found" or blank screen
 
 **Causes**:
 - Script file doesn't exist at the specified path
@@ -18,7 +18,7 @@ Common issues and their solutions.
 - Network path not accessible
 
 **Solutions**:
-1. Verify the file exists in the local goto directory
+1. Verify the file exists in the local script directory
 2. Check the URL matches the file path exactly
 3. Ensure network drive is mounted (Windows: check S: drive)
 4. Check file permissions
@@ -32,7 +32,7 @@ df -h | grep /mnt/s-drive
 
 ### Blank Screen / No Content
 
-**Symptoms**: goto opens but shows nothing
+**Symptoms**: Fynerisor opens but shows nothing
 
 **Causes**:
 - Script doesn't call `window.SetContent()`
@@ -117,7 +117,7 @@ conn := sql.connect(
 )
 ```
 
-2. Check credentials in config file
+2. Check credentials are correct
 3. Verify network access to database server
 4. Test with SQL Server Management Studio first
 
@@ -317,7 +317,7 @@ data := os.read_file(path)
 **Solutions**:
 1. Check file permissions
 2. Close file in other applications
-3. Run goto with appropriate permissions
+3. Run Fynerisor with appropriate permissions
 
 ## Cross-Platform Issues
 
@@ -390,8 +390,7 @@ If you're still stuck:
 1. Check this documentation
 2. Review examples for similar functionality
 3. Test with simpler code to isolate the issue
-4. Contact the goto development team
-5. Check GitLab issues: https://brabgit.global.iff.com/brablab/goto/issues
+4. Open an issue on GitHub: https://github.com/uidbz/fynerisor/issues
 
 ## Common Error Messages
 

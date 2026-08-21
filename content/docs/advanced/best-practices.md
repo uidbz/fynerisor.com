@@ -13,7 +13,7 @@ Guidelines for building robust, maintainable Fynerisor applications.
 Organize your apps logically:
 
 ```
-goto-apps/
+my-apps/
 ├── index.risor           # Main menu/landing page
 ├── tools/
 │   ├── index.risor      # Tools menu

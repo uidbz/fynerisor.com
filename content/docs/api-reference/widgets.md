@@ -4,7 +4,7 @@ type: docs
 weight: 1
 ---
 
-Widgets are interactive UI components. Fynerisor v0.7.0 provides **48+ widgets** with 100% fynerisor coverage.
+Widgets are interactive UI components. Fynerisor v0.8.0 provides **48+ widgets** with 100% fynerisor coverage.
 
 All examples use **Risor v2 syntax** with arrow functions.
 
@@ -714,7 +714,7 @@ See the [Charts example](../examples/35_charts) for a complete demonstration.
 
 ## Summary
 
-Fynerisor v0.7.0 provides **48+ widgets** with 100% coverage:
+Fynerisor v0.8.0 provides **48+ widgets** with 100% coverage:
 
 - **High Priority** (11/11): Button, Label, Entry, Check, Select, Form, Table, ProgressBar, List, Calendar, DateEntry
 - **Medium Priority** (13/13): MultiLineEntry, CheckGroup, RadioGroup, Slider, Icon, Hyperlink, Card, Tree, Accordion, Toolbar, Separator, ActivityIndicator, SelectEntry

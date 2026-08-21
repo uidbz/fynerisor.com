@@ -12,7 +12,7 @@ Real-world examples and code snippets to help you build Fynerisor applications.
 
 ## All Examples
 
-Browse all 35 examples demonstrating different widgets and features:
+Browse all 39 examples demonstrating different widgets and features:
 
 {{< cards >}}
   {{< card link="./01_hello_world" title="Hello World" >}}
@@ -49,6 +49,11 @@ Browse all 35 examples demonstrating different widgets and features:
   {{< card link="./33_image_gallery" title="Image Gallery" >}}
   {{< card link="./34_keyboard_shortcuts" title="Keyboard Shortcuts" >}}
   {{< card link="./35_charts" title="Charts" >}}
+  {{< card link="./36_tie_headless" title="Tie Triple Store (Headless)" >}}
+  {{< card link="./37_tie_gui" title="Tie Triple Browser (GUI)" >}}
+  {{< card link="./38_csv_headless" title="CSV Module (Headless)" >}}
+  {{< card link="./39_json_headless" title="JSON Module (Headless)" >}}
+  {{< card link="./40_concurrent_batch" title="Concurrent Batch (Headless)" >}}
 {{< /cards >}}
 
 ## Tips & Tricks

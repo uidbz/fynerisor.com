@@ -33,7 +33,7 @@ The site includes:
 - Getting started guide
 - API reference for widgets, containers, and global objects  
 - Examples and tutorials
-- Advanced topics (data binding, authentication, etc.)
+- Advanced topics (data binding, best practices, troubleshooting)
 
 ## License
 

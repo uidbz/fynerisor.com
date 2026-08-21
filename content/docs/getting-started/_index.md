@@ -12,7 +12,7 @@ Fynerisor provides Risor v2 script bindings for the Fyne GUI toolkit, enabling y
 
 Fynerisor can be used as a CLI tool to run scripts directly, or embedded as a library in your Go applications to provide scriptable interfaces. The package is split into `core` (headless) and `gui` (with UI) to support both static compilation and full desktop applications.
 
-**Current Version:** **v0.7.0** (Production Ready)
+**Current Version:** **v0.8.0** (Production Ready)
 
 ## Key Features
 
@@ -167,7 +167,7 @@ With the CLI tool and `--watch` flag, changes to your script appear immediately 
 
 ## Risor v2 Syntax
 
-goto uses Risor v2 with modern syntax:
+Fynerisor uses Risor v2 with modern syntax:
 
 ### Arrow Functions
 ```js

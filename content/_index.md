@@ -12,9 +12,10 @@ Fynerisor provides Risor v2 script bindings for the Fyne GUI toolkit, enabling y
 - 🌐 **Browser Package** - Reusable browser UI for navigable, script-driven apps
 - ⌨️ **Keyboard Shortcuts** - Global shortcuts and menu integration
 - 🔧 **Embeddable** - Use as a library in your Go applications  
-- 📦 **Module System** - HTTP, SQL, OS, File I/O, Time, and String utilities
+- 📦 **Module System** - HTTP, SQL, CSV, JSON, OS, File I/O, Time, Exec, and String utilities
+- 🔗 **Tie Triple Store** - Client for the tie triple-store daemon
 - 🔄 **Import System** - Load scripts from local files or HTTP(S) URLs with namespace isolation
-- 🧵 **Concurrency** - Background tasks with `go()` and safe GUI updates
+- 🧵 **Concurrency** - Background tasks with `go()`, plus parallel headless batch via `core.EvalBatch`
 - 📱 **Cross-Platform** - Linux, Windows, macOS, Android
 - ⚡ **Static Compilation** - Headless mode with no GUI dependencies
 
@@ -27,7 +28,7 @@ Fynerisor provides Risor v2 script bindings for the Fyne GUI toolkit, enabling y
 **Quick snippet** (simplified for brevity - [view full example on GitHub ↗](https://github.com/uidbz/fynerisor/blob/main/examples/hello.risor)):
 
 ```js
-require(["v0.6", "@gui"])
+require(["v0.8", "@gui"])
 
 let count = 0
 let label = widget.NewLabel(sprintf("Count: %d", count))

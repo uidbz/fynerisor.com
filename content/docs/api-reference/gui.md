@@ -78,7 +78,7 @@ Navigates to a different URL. Supports absolute and relative paths.
 
 ```js
 // Absolute URL
-gui.goto("https://goto.global.iff.com/app/myapp")
+gui.goto("https://example.com/app/myapp")
 
 // Relative path (same directory)
 gui.goto("./other-app.risor")
@@ -101,7 +101,7 @@ Opens a URL in the system's default web browser.
 
 ```js
 gui.OpenBrowser("https://example.com")
-gui.OpenBrowser("https://goto.global.iff.com/docs")
+gui.OpenBrowser("https://example.com/docs")
 ```
 
 **Use cases**: External links, documentation, help pages

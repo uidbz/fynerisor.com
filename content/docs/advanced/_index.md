@@ -6,23 +6,21 @@ sidebar:
   open: true
 ---
 
-Advanced features and techniques for goto development.
+Advanced features and techniques for Fynerisor development.
 
 ## Topics
 
 {{< cards >}}
-  {{< card link="./configuration" title="Configuration" >}}
-  {{< card link="./authentication" title="Authentication" >}}
+  {{< card link="./data-binding" title="Data Binding" >}}
   {{< card link="./best-practices" title="Best Practices" >}}
   {{< card link="./troubleshooting" title="Troubleshooting" >}}
 {{< /cards >}}
 
 ## Overview
 
-This section covers advanced topics for experienced goto developers, including:
+This section covers advanced topics for experienced Fynerisor developers, including:
 
-- Configuration and credential management
-- Authentication with protected endpoints
+- Data binding between widgets and application state
 - Best practices for app development
 - Performance optimization
 - Common issues and solutions

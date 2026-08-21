@@ -11,7 +11,7 @@ Fynerisor provides Risor v2 script bindings for the Fyne GUI toolkit, enabling y
 Write GUI applications in scripts instead of compiled code - perfect for rapid prototyping, tools, and embeddable interfaces
 {{< /callout >}}
 
-## Current Version: **v0.7.0**
+## Current Version: **v0.8.0**
 
 Fynerisor is production-ready with comprehensive widget coverage:
 - **48+ Widgets** - Comprehensive Fyne coverage with all major widgets
@@ -20,7 +20,9 @@ Fynerisor is production-ready with comprehensive widget coverage:
 - **Keyboard Shortcuts** - Global shortcuts and menu integration
 - **Risor v2** - Modern syntax with arrow functions and functional iteration
 - **Data Binding** - Reactive UIs with automatic updates
-- **Complete Module System** - HTTP, SQL, OS, Time, File I/O, Strings, Filepath
+- **Complete Module System** - HTTP, SQL, CSV, JSON, OS, Time, File I/O, Strings, Filepath, Exec
+- **Tie Triple Store** - Client for the tie triple-store daemon (add, query, batch)
+- **Concurrent Batch** - Compile once, run many inputs in parallel with `core.EvalBatch`
 - **Static Compilation** - Headless mode via `core` package with no GUI dependencies
 - **Embeddable** - Use as a library in your Go applications
 
