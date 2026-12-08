@@ -1,6 +1,13 @@
 # Hugo configuration file
 title: Fynerisor
 
+# The site is deployed as a tie-runner service (`fynerisor-com`) and served
+# behind its own hostname through the runner's data plane, so the hostname owns
+# the origin and the baseURL is the hostname. Keep it in sync with the Caddy
+# block: the runner strips its /service/<name> prefix only when it sees
+# Host != X-Forwarded-Host, i.e. a clean hostname.
+baseURL: https://fynerisor.com/
+
 # import hextra as module
 module:
   imports:
@@ -59,3 +66,12 @@ params:
 
   editURL:
     enable: false
+
+minify:
+  minifyOutput: true
+  tdewolff:
+    html:
+      # Keep attribute quotes. Where a reverse proxy rewrites root-relative
+      # attributes it matches `="/`; the default minifier emits `href=/css/x`
+      # and such attributes become invisible to it. Costs a few bytes.
+      keepQuotes: true
